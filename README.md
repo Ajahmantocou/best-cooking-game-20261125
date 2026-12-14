@@ -50,6 +50,14 @@ Four renders of the game itself, taken in a browser from the live game:
 being built), `2-play.jpg` (a dish mid-assembly, a patty on the grill),
 `3-start.jpg` (the title screen), `4-end.jpg` (the shift complete).
 
+## Tests
+
+The pure modules (`random.js`, `config.js`, `route.js`, `world.js`) are covered
+by deterministic tests in `tests/game-rules.test.mjs`: seeded randomness, menu
+and station consistency, route finding around counters, order spawning,
+chopping, grill timing, serving and scoring, order expiry, and shift end.
+Run them with `npm test` (Node's built-in test runner, no dependencies).
+
 ## Play it
 
 Serve `game/` with any static server (for example `node serve.ts`, then open
